@@ -1,0 +1,6 @@
+{
+  "name": "App Build",
+  "description": "AI-powered coding workspace to build web apps, inspect Android & Flutter projects, import GitHub repos, debug errors, and export Termux build scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

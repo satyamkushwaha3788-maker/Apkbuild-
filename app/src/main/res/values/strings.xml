@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">App Build</string>
+    <string name="app_tagline">Build Anything. Fix Everything. Launch Anywhere.</string>
+    <string name="brand_subline">Your Idea. Your Code. Your App.</string>
+    <string name="guest_mode_badge">Local Guest Mode • No Login</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_builder">Builder</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_builds">Builds</string>
+</resources>
